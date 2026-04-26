@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hồ sơ nhà hàng</title>
+</head>
+<body>
+<h2>Cập nhật hồ sơ nhà hàng</h2>
+<form action="/restaurant/save" method="post">
+    <label for="storeName">Tên cửa hàng:</label>
+    <input type="text" id="storeName" name="storeName" />
+
+    <br/>
+
+    <label for="phone">Số điện thoại:</label>
+    <input type="text" id="phone" name="phone" />
+
+    <br/>
+
+    <label for="active">Đang mở cửa:</label>
+    <input type="checkbox" id="active" name="active" value="true" />
+
+    <br/>
+    <button type="submit">Lưu</button>
+</form>
+</body>
+</html>
